@@ -37,6 +37,7 @@ mcp-gateway.db
 # 规范和文档目录（项目特定）
 specs/
 docs/
+stories/
 test*
 
 # MCP Arch Diagram 生成器输出目录
