@@ -10,8 +10,7 @@
   "homepage": "https://github.com/lvdaxianer/lvdaxianerplus-ai/tree/main/mcp/mcp-http-gateway",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lvdaxianer/lvdaxianerplus-ai.git",
-    "directory": "mcp/mcp-http-gateway"
+    "url": "git+https://github.com/lvdaxianerplus-ai/mcp-http-gateway.git"
   },
   "bugs": {
     "url": "https://github.com/lvdaxianer/lvdaxianerplus-ai/issues"
